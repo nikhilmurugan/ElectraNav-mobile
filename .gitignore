@@ -1,0 +1,136 @@
+
+# ==========================================
+# ElectraNav Mobile - Git Ignore Configuration
+# ==========================================
+
+# Flutter and Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# Build and generated artifacts
+build/
+coverage/
+**/build/
+*.apk
+*.aab
+*.apks
+*.ipa
+*.class
+*.dex
+
+# Android Gradle and local configuration
+.gradle/
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/captures/
+android/app/debug/
+android/app/profile/
+android/app/release/
+**/.cxx/
+**/.externalNativeBuild/
+
+# Android signing credentials
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+secrets.dart
+api_keys.dart
+config.local.dart
+google-services.json
+GoogleService-Info.plist
+*service-account*.json
+
+# iOS generated files
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+**/xcuserdata/
+*.mobileprovision
+*.cer
+
+# Desktop generated files
+macos/Pods/
+macos/Flutter/ephemeral/
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# IDE and editor settings
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+.atom/
+.history/
+
+# Debugging and symbolication
+app.*.symbols
+app.*.map.json
+*.log
+*.stackdump
+.build/
+.buildlog/
+
+# Local databases and private mission data
+*.db
+*.sqlite
+*.sqlite3
+mission_history.json
+latest_mission.json
+latest_normal_mission.json
+latest_shortest_mission.json
+latest_compare_mission.json
+
+# Generated reports and temporary files
+reports/
+generated_reports/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python utilities and caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Local archives
+*.zip
+*.rar
+*.7z
+
+# Miscellaneous
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# End of configuration
+/analyze_output.txt
+/fresh_analyze.txt
