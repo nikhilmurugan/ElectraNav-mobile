@@ -52,27 +52,22 @@ ElectraNav extends conventional mobile EV navigation through an integrated missi
 
 The primary research contribution is the coordinated integration of EV intelligence capabilities within a unified web and mobile architecture, supporting decision-making across the electric vehicle mission lifecycle.
 
+
 ## System Architecture
 
 ```mermaid
 flowchart TD
-    A[Flutter Mobile Application] --> B[Provider State Management]
-    B --> C[REST API Service Layer]
-    C <-->|JSON Communication| D[Centralized Flask Backend]
-
-    D --> E[Route and Energy Intelligence]
-    D --> F[Battery and Charging Intelligence]
-    D --> G[Digital Twin and Mission Analytics]
-
-    E --> H[Adaptive Decision Support]
-    F --> H
-    G --> H
-
-    H --> I[Mobile Dashboards and Recommendations]
-    I --> J[PDF Reporting and Mission Insights]
-
-    K[(Datasets and ML Models)] <--> D
-    L[OSRM and External Services] <--> D
+    A["Flutter Mobile Application"] --> B["Provider & REST API Layer"]
+    B <-->|JSON| C["Centralized Flask Backend"]
+    D["Datasets & ML Models"] <--> C
+    E["OSRM & External APIs"] <--> C
+    C --> F["Route & Energy Intelligence"]
+    C --> G["Battery & Charging Intelligence"]
+    C --> H["Digital Twin & Mission Analytics"]
+    F --> I["Adaptive Decision Support"]
+    G --> I
+    H --> I
+    I --> J["Dashboards, Recommendations & PDF Reports"]
 ```
 
 The mobile application uses a layered architecture that separates presentation, state management and API communication. Computational intelligence and mission analysis are coordinated through the centralized Flask backend, while Flutter provides interactive dashboards, visualizations and analytical reports.
